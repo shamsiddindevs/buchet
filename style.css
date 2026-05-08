@@ -1,0 +1,281 @@
+
+        /* Umumiy sozlamalar */
+        :root {
+            --bg-color: #212121;
+            --topbar-bg: #323232;
+            --card-bg: #0a0a0a;
+            --text-main: #ffffff;
+            --text-muted: #a0a0a0;
+            --accent-pink: #ff6b8b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+        }
+
+        /* Eng yuqori qism (Top bar) */
+        .top-bar {
+            background-color: var(--topbar-bg);
+            padding: 8px 30px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+        
+        .top-bar span {
+            cursor: pointer;
+        }
+
+        /* Asosiy konteyner */
+        .app-container {
+            display: flex;
+            height: calc(100vh - 34px);
+        }
+
+        /* Yon panel (Sidebar) */
+        .sidebar {
+            width: 240px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .logo img {
+            width: 150px;
+            /* height: 30px; */
+            border-radius: 8px;
+            
+        }
+
+        .nav-menu {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .nav-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 12px 15px;
+            border-radius: 25px;
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-item:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        .nav-item.active {
+            background-color: var(--card-bg);
+        }
+
+        .nav-item i {
+            font-size: 18px;
+            width: 20px;
+            text-align: center;
+        }
+
+        /* Asosiy qism (Main Content) */
+        .main-content {
+            flex-grow: 1;
+            padding: 20px 30px 20px 0;
+            overflow-y: auto;
+        }
+
+        /* Qidiruv va profil qismi (Header) */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .search-bar {
+            background-color: var(--topbar-bg);
+            border-radius: 20px;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            width: 50%;
+        }
+
+        .search-bar input {
+            background: none;
+            border: none;
+            color: white;
+            outline: none;
+            width: 100%;
+            font-size: 14px;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 20px;
+        }
+
+        .action-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        /* Kategoriyalar */
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .category-card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .category-card .icon-placeholder {
+            font-size: 30px;
+        }
+
+        .category-info h4 {
+            font-size: 14px;
+            margin-bottom: 2px;
+        }
+
+        .category-info p {
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        /* Hikoyalar (Stories/Brands) */
+        .stories-container {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 15px 20px;
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .story-circle {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            padding: 2px;
+            cursor: pointer;
+        }
+
+        .story-circle .inner {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background-color: #222;
+            border: 2px solid var(--card-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            text-align: center;
+            overflow: hidden;
+        }
+        
+        .story-circle .inner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Banner qismi */
+        .banners-section {
+            display: flex;
+            gap: 15px;
+            height: 250px;
+        }
+
+        .main-banner {
+            flex: 2.5;
+            background: linear-gradient(135deg, #ff8da1 0%, #ff5e7e 100%);
+             background-image: url(https://buchet.uz/_next/image?url=https%3A%2F%2Ftfstorage.buchet.uz%2Fapi%2Ffiles%2F2025%2F05%2F20%2F1747748828874-Buchet%20prime%20bannerNEW.webp&w=1200&q=75);
+            border-radius: 20px;
+             background-size: cover;
+            padding: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .main-banner h1 {
+            font-size: 40px;
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+
+        .main-banner h2 {
+            font-size: 24px;
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        .delivery-badge {
+            background: linear-gradient(to right, #ffb347, #ff7b00);
+            padding: 10px 20px;
+            border-radius: 25px;
+            display: inline-block;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+
+        .side-banner {
+            flex: 1;
+            background-color: var(--card-bg);
+             background-image: url(https://buchet.uz/_next/image?url=https%3A%2F%2Ftfstorage.buchet.uz%2Fapi%2Ffiles%2F2026%2F04%2F29%2F1777465305326-%C3%90%C2%9C%C3%90%C2%BE%C3%90%C2%BD%C3%91%C2%82%C3%90%C2%B0%C3%90%C2%B6%C3%90%C2%BD%C3%90%C2%B0%C3%91%C2%8F%20%C3%90%C2%BE%C3%90%C2%B1%C3%90%C2%BB%C3%90%C2%B0%C3%91%C2%81%C3%91%C2%82%C3%91%C2%8C%201%20%C3%90%C2%BA%C3%90%C2%BE%C3%90%C2%BF%C3%90%C2%B8%C3%91%C2%8F%2027.webp&w=1200&q=75) ;
+              background-size: cover;
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .side-banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
